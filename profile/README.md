@@ -99,4 +99,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=NO-BODY01&show_icons=true&locale=en&layout=compact" alt="NO-BODY01" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=no-body01&show_icons=true&locale=en" alt="no-body01" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=NO-BODY01&show_icons=true&locale=en" alt="NO-BODY01" /></p>
